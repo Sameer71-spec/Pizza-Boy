@@ -1,0 +1,48 @@
+Welcome to our restaurant! We serve delicious pizzas, burgers, and more.
+
+MENU CATEGORIES:
+We offer four main categories: Pizza, Burgers, Drinks, and Desserts.
+
+PIZZA DETAILS:
+Our pizzas are made with fresh ingredients and baked in a traditional oven. All pizzas are available in two sizes: Regular (8 inches) and Large (12 inches). The prices shown are for regular size. Large size costs 150 rupees extra.
+
+Margherita Pizza: Our classic pizza features fresh mozzarella cheese, tangy tomato sauce, and aromatic basil leaves. It's a timeless favorite that never disappoints.
+
+Chicken Tikka Pizza: This is one of our most popular items! We use tender chicken tikka pieces marinated in special spices, topped with onions, bell peppers, and our signature tikka sauce. It's spicy and flavorful.
+
+Pepperoni Pizza: Loaded with premium pepperoni slices and extra mozzarella cheese. Perfect for meat lovers who enjoy a classic American-style pizza.
+
+Veggie Supreme Pizza: A vegetarian delight featuring fresh bell peppers, onions, mushrooms, black olives, and juicy tomatoes. Healthy and delicious!
+
+BURGER DETAILS:
+All our burgers come with french fries and a choice of sauce (ketchup, mayo, or special sauce).
+
+Classic Beef Burger: Made with a juicy 100% beef patty, fresh lettuce, ripe tomatoes, onions, and our special house sauce. Served in a toasted sesame bun.
+
+Chicken Burger: Features a crispy fried chicken fillet with creamy mayo, crisp lettuce, and tangy pickles. A crowd favorite!
+
+Veggie Burger: Our plant-based patty is made from beans, vegetables, and spices. Topped with fresh vegetables and special sauce. Great for vegetarians!
+
+DRINKS:
+We offer a variety of refreshing beverages to complement your meal.
+
+Coca Cola: Chilled 330ml can of classic Coca Cola.
+Fresh Lime Soda: Made fresh with lime juice, soda water, and mint leaves. Very refreshing!
+Mango Lassi: Traditional Indian yogurt drink blended with sweet mango pulp. Creamy and delicious.
+
+DESSERTS:
+End your meal on a sweet note!
+
+Chocolate Brownie: Warm, gooey chocolate brownie served with a scoop of vanilla ice cream. Perfect for chocolate lovers.
+Gulab Jamun: Traditional Indian sweet made from milk solids, deep-fried and soaked in sugar syrup. Served warm (2 pieces).
+
+SPECIAL COMBOS:
+- Pizza Combo: Any regular pizza + 1 drink = Save 50 rupees
+- Burger Combo: Any burger + 1 drink = Save 30 rupees
+- Family Meal: 2 large pizzas + 4 drinks + 1 dessert = 1299 rupees (Save 200 rupees)
+
+ALLERGEN INFORMATION:
+- All pizzas contain gluten and dairy
+- Veggie options are available for vegetarians
+- Please inform us of any allergies when ordering
+- We can customize toppings based on your preferences

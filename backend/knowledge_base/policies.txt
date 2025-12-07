@@ -1,0 +1,68 @@
+RESTAURANT POLICIES AND PROCEDURES
+
+ORDERING PROCESS:
+1. Customers can place orders through our chatbot or by calling us
+2. We accept both dine-in and delivery orders
+3. For dine-in, please mention your table number
+4. For delivery, please provide your complete address and phone number
+
+ORDER MODIFICATION:
+- Orders can be modified within 5 minutes of placement
+- After 5 minutes, the order goes to the kitchen and cannot be modified
+- You can add items to your order anytime before it's marked as "Preparing"
+
+ORDER CANCELLATION POLICY:
+- Orders can be cancelled within 10 minutes of placement
+- No cancellation charges for orders cancelled within this time
+- Once the order status changes to "Preparing", cancellation is not possible
+- For delivery orders, cancellation is allowed until the order is dispatched
+
+ORDER STATUS TRACKING:
+Our orders go through these stages:
+1. Pending: Order received and being processed
+2. Confirmed: Order confirmed and sent to kitchen
+3. Preparing: Food is being prepared
+4. Ready: Food is ready for pickup/delivery
+5. Dispatched: Delivery order has been sent out (delivery only)
+6. Delivered: Order completed successfully
+
+DELIVERY INFORMATION:
+- Delivery is available within 5 km radius
+- Delivery charges: 40 rupees (free for orders above 500 rupees)
+- Estimated delivery time: 30-45 minutes
+- We deliver from 11:00 AM to 11:00 PM
+
+PAYMENT METHODS:
+We accept:
+- Cash on delivery
+- Credit/Debit cards
+- UPI payments (Google Pay, PhonePe, Paytm)
+- Digital wallets
+
+DINE-IN INFORMATION:
+- Restaurant hours: 11:00 AM to 11:00 PM (all days)
+- Table reservation available (call us)
+- Free WiFi available for customers
+- Family-friendly environment
+
+CUSTOMER SERVICE:
+- For any issues or complaints, please contact our support
+- We aim to resolve all issues within 24 hours
+- Customer satisfaction is our priority
+
+SPECIAL REQUESTS:
+- We can customize spice levels (mild, medium, hot)
+- Extra cheese or toppings available at additional cost
+- Special dietary requirements can be accommodated (inform us in advance)
+- Birthday/celebration special arrangements available
+
+HYGIENE AND SAFETY:
+- All food is prepared in a clean, hygienic environment
+- We follow strict food safety standards
+- Regular health inspections conducted
+- Staff trained in food handling and safety
+
+CONTACT INFORMATION:
+- Phone: +91-XXXXXXXXXX
+- Email: support@restaurant.com
+- Address: [Restaurant Address]

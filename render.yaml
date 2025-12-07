@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: antigravity-chatbot
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: |
+      cd backend && pip install -r requirements.txt && pip install gunicorn && python seed_data.py
+    startCommand: cd backend && gunicorn app:app --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.10.0"

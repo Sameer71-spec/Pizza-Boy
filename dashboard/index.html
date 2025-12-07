@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AntiGravity - Restaurant Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">🍕</span>
+                <h1>AntiGravity</h1>
+            </div>
+            <nav>
+                <a href="#" class="nav-item active" data-section="overview">
+                    <span class="icon">📊</span> Overview
+                </a>
+                <a href="#" class="nav-item" data-section="orders">
+                    <span class="icon">📦</span> Orders
+                </a>
+                <a href="#" class="nav-item" data-section="menu">
+                    <span class="icon">📋</span> Menu
+                </a>
+                <a href="#" class="nav-item" data-section="chat">
+                    <span class="icon">🤖</span> Chat Test
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="refresh-btn" onclick="refreshData()">🔄 Refresh</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <h2 id="page-title">Dashboard Overview</h2>
+                <div class="header-actions">
+                    <span class="status-indicator">🟢 Live</span>
+                    <span id="current-time"></span>
+                </div>
+            </header>
+
+            <!-- Overview Section -->
+            <section id="overview-section" class="section active">
+                <!-- Stats Cards -->
+                <div class="stats-container">
+                    <div class="stat-card total">
+                        <div class="stat-icon">📦</div>
+                        <div class="stat-info">
+                            <h3>Total Orders</h3>
+                            <p id="total-orders">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card pending">
+                        <div class="stat-icon">⏳</div>
+                        <div class="stat-info">
+                            <h3>Pending</h3>
+                            <p id="pending-orders">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card completed">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-info">
+                            <h3>Completed</h3>
+                            <p id="completed-orders">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card cancelled">
+                        <div class="stat-icon">❌</div>
+                        <div class="stat-info">
+                            <h3>Cancelled</h3>
+                            <p id="cancelled-orders">0</p>
+                        </div>
+                    </div>
+                    <div class="stat-card revenue">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-info">
+                            <h3>Revenue</h3>
+                            <p id="total-revenue">Rs. 0</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts -->
+                <div class="charts-container">
+                    <div class="chart-card">
+                        <h3>Category Distribution</h3>
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h3>Order Status</h3>
+                        <canvas id="statusChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Recent Orders -->
+                <div class="recent-orders-card">
+                    <h3>📋 Recent Orders</h3>
+                    <table class="orders-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Item</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="recent-orders-body">
+                            <!-- Orders loaded dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Orders Section -->
+            <section id="orders-section" class="section">
+                <div class="section-header">
+                    <h3>All Orders</h3>
+                    <select id="status-filter" onchange="filterOrders()">
+                        <option value="all">All Status</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Delivered">Delivered</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+                </div>
+                <table class="orders-table full-width">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Item</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="all-orders-body">
+                        <!-- Orders loaded dynamically -->
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Menu Section -->
+            <section id="menu-section" class="section">
+                <div class="section-header">
+                    <h3>Menu Management</h3>
+                    <button class="btn-primary" onclick="showAddItemModal()">+ Add Item</button>
+                </div>
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Menu items loaded dynamically -->
+                </div>
+            </section>
+
+            <!-- Chat Test Section -->
+            <section id="chat-section" class="section">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <h3>🤖 Chat with AntiGravity</h3>
+                    </div>
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message bot">
+                            <span class="message-content">Hello! Welcome to our restaurant! How can I help you today?</span>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="chat-input" placeholder="Type a message..." onkeypress="handleChatKeypress(event)">
+                        <button onclick="sendChatMessage()">Send</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Add/Edit Menu Item Modal -->
+    <div id="item-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Add Menu Item</h2>
+            <form id="item-form" onsubmit="saveMenuItem(event)">
+                <input type="hidden" id="item-id">
+                <div class="form-group">
+                    <label>Item Name</label>
+                    <input type="text" id="item-name" required>
+                </div>
+                <div class="form-group">
+                    <label>Price (Rs.)</label>
+                    <input type="number" id="item-price" required step="0.01">
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="item-category" required>
+                        <option value="Pizza">Pizza</option>
+                        <option value="Burger">Burger</option>
+                        <option value="Drinks">Drinks</option>
+                        <option value="Desserts">Desserts</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea id="item-detail" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Save</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
